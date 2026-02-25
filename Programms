@@ -1,0 +1,20 @@
+print("===== STUDENT ADMISSION FORM =====")
+
+name = input("Enter Student Name: ")
+age = int(input("Enter Age: "))
+gender = input("Enter Gender (Male/Female): ")
+course = input("Enter Course Applied For: ")
+marks = float(input("Enter 12th Marks Percentage: "))
+
+if marks >= 50:
+    status = "Eligible for Admission"
+else:
+    status = "Not Eligible for Admission"
+
+print("\n===== ADMISSION DETAILS =====")
+print("Name:", name)
+print("Age:", age)
+print("Gender:", gender)
+print("Course:", course)
+print("Marks:", marks, "%")
+print("Admission Status:", status)

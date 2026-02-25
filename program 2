@@ -1,0 +1,12 @@
+arr = []
+
+n = int(input("Enter number of elements: "))
+
+for i in range(n):
+    value = int(input("Enter element: "))
+    arr.append(value)
+
+print("Array elements:", arr)
+print("Sum of elements:", sum(arr))
+print("Maximum element:", max(arr))
+print("Minimum element:", min(arr))
